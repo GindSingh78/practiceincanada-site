@@ -1,5 +1,5 @@
 /*
- * Practice in Canada: Eligibility Navigator rules
+ * Practice in Canada: Pathway Explorer rules
  * ------------------------------------------------
  * RULES_VERSION: 1.0.1-draft
  * LAST_REVIEWED: 2026-12-09 (desk research against official websites, NOT reviewed by a licensing expert)
@@ -22,7 +22,7 @@
  *
  * CHANGELOG
  *  1.0.0-draft (2026-12-09): first version.
- *  1.0.1-draft (2026-12-09): scope change: removed the immigration/work-authorization next steps and the IRCC link. The navigator covers licensing and practice fit only.
+ *  1.0.1-draft (2026-12-09): scope: the tool covers licensing and practice fit only; removed a non-licensing next step. Renamed Pathway Explorer.
  */
 window.PIC_NAV_RULES = {
   version: "1.0.1-draft",

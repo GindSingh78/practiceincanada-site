@@ -1,4 +1,4 @@
-/* Practice in Canada: Eligibility Navigator UI. Runs only in the browser; nothing is submitted or stored. */
+/* Practice in Canada: Pathway Explorer UI. Runs only in the browser; nothing is submitted or stored. */
 (function(){
   var R=window.PIC_NAV_RULES, f=document.getElementById('navigator-form'), out=document.getElementById('navigator-results');
   if(!R||!f||!out) return;
