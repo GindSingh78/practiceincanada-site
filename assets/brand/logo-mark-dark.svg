@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Practice in Canada"><title>Practice in Canada</title><defs><clipPath id="c"><rect width="64" height="64" rx="15"/></clipPath></defs>
+<g clip-path="url(#c)">
+<rect width="64" height="64" fill="#FAF7F1"/>
+<circle cx="44" cy="20" r="7" fill="#E0A030"/>
+<path d="M0 40C12 33.5 22 34 32 38C42 42 52 41 64 36V64H0Z" fill="#CFE3DE"/>
+<path d="M8 64C20 57 40 56 34.5 47.5C31.6 43.6 29.2 42.6 30.4 39.8L37.4 39.8C38.6 41.6 42.4 42.6 47 46C53.5 50.8 54 57.5 58 64Z" fill="#17504A"/>
+</g></svg>
